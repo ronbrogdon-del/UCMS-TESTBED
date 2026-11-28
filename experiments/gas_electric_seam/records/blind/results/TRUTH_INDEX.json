@@ -1,0 +1,111 @@
+{
+ "runs": {
+  "R01": {
+   "scenarios": [
+    "S01"
+   ],
+   "out_sha256": "f6d6533aeab9c3b58993c5458389497cc680f91f2542226d28dbe7652c2e03b9"
+  },
+  "R02": {
+   "scenarios": [
+    "S02"
+   ],
+   "out_sha256": "caf7089d6daadaebdac1d61b78a4960652d47d605c39893afc6cb530d3057d72"
+  },
+  "R03": {
+   "scenarios": [
+    "S03"
+   ],
+   "out_sha256": "457c48c6dc051a0fe47778a57e878475331673406added028a1aea7359f8a761"
+  },
+  "R04": {
+   "scenarios": [
+    "S04"
+   ],
+   "out_sha256": "04344c150f150fbd6918d4dc72dd7dcbacf77fc634d52ec2633ee62e2ab2ae60"
+  },
+  "R05": {
+   "scenarios": [
+    "S05"
+   ],
+   "out_sha256": "dce313e80a515e41b7ae76871ffa108a09e264db0e3660e514486f76aecc5d67"
+  },
+  "R06": {
+   "scenarios": [
+    "S06"
+   ],
+   "out_sha256": "ec4c11795a08ca437080d4b6845a28181dbeee037bfd1919b8ffa31505bb5405"
+  },
+  "R07": {
+   "scenarios": [
+    "S07"
+   ],
+   "out_sha256": "3ec47d9540853a6e417f40fcafda53c3841db9dc0814ca02624cbc46c46c1b6b"
+  },
+  "R08": {
+   "scenarios": [
+    "S08"
+   ],
+   "out_sha256": "4184d69476462c7c5a97831b5833c110c7e19702ed15daed2e9805ebe71b0d62"
+  },
+  "R09": {
+   "scenarios": [
+    "S09"
+   ],
+   "out_sha256": "eb0e3d303a0b6946b4548c145e1c0c76eda90f5299e3238cfce5bac64a9b20c3"
+  },
+  "R10": {
+   "scenarios": [
+    "S10"
+   ],
+   "out_sha256": "2192208020f2389b2f68ffa95226166fe702d06c9df0a57699eb28130f42f96f"
+  },
+  "R11": {
+   "scenarios": [
+    "S11"
+   ],
+   "out_sha256": "4ed38059d1d8d1b004d2dd0fe09012cbdc1fe3ba0fced85e67316563bf3de62a"
+  },
+  "R12": {
+   "scenarios": [
+    "S12"
+   ],
+   "out_sha256": "2aceb5317fee279a8269b55cf8592dd1c65b18c788b0afdbd8d944bd4f96917b"
+  },
+  "R13": {
+   "scenarios": [
+    "S13"
+   ],
+   "out_sha256": "060b97c1d9c735953a3c4c2669dc487a80b1be74802bf25a51dad1a37e30a4b5"
+  },
+  "R14": {
+   "scenarios": [
+    "S14"
+   ],
+   "out_sha256": "5419a18be60ae253ead1eafe153d209776660fa0870db1df820be55c68a17970"
+  },
+  "R15": {
+   "scenarios": [
+    "S15"
+   ],
+   "out_sha256": "8e7ef30a9107124c7679bd9cf8d6de73ab9490a5edaa2cb81d5f22012a607c65"
+  },
+  "R16": {
+   "scenarios": [
+    "S16"
+   ],
+   "out_sha256": "c18fdab850365fcb2e5010d1efead8a162575f63cfef6e14d1390afd77a720e4"
+  },
+  "R17": {
+   "scenarios": [
+    "S17",
+    "S18",
+    "S19",
+    "S20"
+   ],
+   "out_sha256": "227907834260101d29f227c027eed3aa2647dad0bcba1e02eec7041390a44ba4"
+  }
+ },
+ "inputs_zip_sha256": "754014906b577c9b83f319ba1cfe0ad6c766bcdac12bebd4c2e63c0210d42f03",
+ "answer_key_sha256": "1fbe54c83b8bae0eaeeff535a89aac64d3368c93868aa08217473c53c70124a1"
+}

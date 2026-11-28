@@ -1,0 +1,51 @@
+{
+ "c1_gate_opens_strain": 160,
+ "c1_pass": true,
+ "c2_control_gates": 0,
+ "c2_pass": true,
+ "c3_scenarios_with_runback": 10,
+ "c3_inputs": 100,
+ "c3_gate_before_runback": 100,
+ "c3_pass": true,
+ "c3_lead_h_median": 17.38,
+ "c3_lead_h_min": 14.6,
+ "c3_lead_h_max": 25.52,
+ "q1_inputs_B0_sounds": 160,
+ "q1_gate_before_B0": 160,
+ "q1_share": 1.0,
+ "q1_pass": true,
+ "q1_lead_h_median": 11.12,
+ "q2_B1": {
+  "gate_earlier": 16,
+  "of": 160,
+  "share": 0.1,
+  "ties": 112,
+  "median_diff_min": 0.0,
+  "method_fired_strain": 160,
+  "false_alarms_method": 0,
+  "false_gates_gate": 0,
+  "adds_value": false
+ },
+ "q2_B2": {
+  "gate_earlier": 147,
+  "of": 160,
+  "share": 0.9188,
+  "ties": 12,
+  "median_diff_min": 20.0,
+  "method_fired_strain": 160,
+  "false_alarms_method": 0,
+  "false_gates_gate": 0,
+  "adds_value": true
+ },
+ "q2_B3": {
+  "gate_earlier": 0,
+  "of": 160,
+  "share": 0.0,
+  "ties": 0,
+  "median_diff_min": -55.0,
+  "method_fired_strain": 160,
+  "false_alarms_method": 0,
+  "false_gates_gate": 0,
+  "adds_value": false
+ }
+}

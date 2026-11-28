@@ -1,0 +1,1367 @@
+{
+ "beacon_outputValue": "E4AA2BB1E615096BD8F1C072612FD37870D819665FFE5C387763DB119AEA06B5",
+ "derived_seed": 184922378773829663,
+ "pool": {
+  "radius_km": [
+   475,
+   500,
+   550,
+   575,
+   600,
+   650,
+   675,
+   700
+  ],
+  "ramp_h": [
+   0.25,
+   0.5,
+   1,
+   2,
+   4,
+   6
+  ],
+  "strain_start_h": [
+   6.5,
+   7.0,
+   7.5,
+   8.0,
+   8.5,
+   9.0
+  ],
+  "failure": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   [
+    "houston_c15",
+    [
+     15
+    ],
+    "isolate"
+   ],
+   [
+    "houston_c20",
+    [
+     20
+    ],
+    "isolate"
+   ],
+   [
+    "victoria",
+    [
+     9,
+     24
+    ],
+    "isolate"
+   ],
+   [
+    "victoria",
+    [
+     9,
+     24
+    ],
+    "bypass"
+   ],
+   [
+    "station_c21",
+    [
+     21
+    ],
+    "isolate"
+   ],
+   [
+    "station_c23",
+    [
+     23
+    ],
+    "isolate"
+   ],
+   [
+    "station_c27",
+    [
+     27
+    ],
+    "isolate"
+   ],
+   [
+    "station_c1",
+    [
+     1
+    ],
+    "isolate"
+   ],
+   [
+    "dallas_c2",
+    [
+     2
+    ],
+    "isolate"
+   ],
+   [
+    "permian",
+    [
+     11
+    ],
+    "isolate"
+   ]
+  ],
+  "failure_delay_h": [
+   0.5,
+   1,
+   2,
+   3,
+   4,
+   6
+  ]
+ },
+ "pre_h": 6,
+ "window_h": 30,
+ "scenarios": [
+  {
+   "kind": "strain",
+   "radius_km": 500,
+   "ramp_h": 4.0,
+   "strain_start_h": 9.0,
+   "failure": {
+    "station": "station_c23",
+    "comps": [
+     23
+    ],
+    "mode": "isolate",
+    "t_fail_h": 10.0,
+    "delay_h": 1.0,
+    "acute_class": false
+   },
+   "scenario_id": "S01"
+  },
+  {
+   "kind": "strain",
+   "radius_km": 575,
+   "ramp_h": 2.0,
+   "strain_start_h": 7.5,
+   "failure": {
+    "station": "permian",
+    "comps": [
+     11
+    ],
+    "mode": "isolate",
+    "t_fail_h": 9.5,
+    "delay_h": 2.0,
+    "acute_class": false
+   },
+   "scenario_id": "S02"
+  },
+  {
+   "kind": "strain",
+   "radius_km": 475,
+   "ramp_h": 2.0,
+   "strain_start_h": 6.5,
+   "failure": null,
+   "scenario_id": "S03"
+  },
+  {
+   "kind": "strain",
+   "radius_km": 600,
+   "ramp_h": 4.0,
+   "strain_start_h": 8.0,
+   "failure": {
+    "station": "station_c21",
+    "comps": [
+     21
+    ],
+    "mode": "isolate",
+    "t_fail_h": 14.0,
+    "delay_h": 6.0,
+    "acute_class": false
+   },
+   "scenario_id": "S04"
+  },
+  {
+   "kind": "strain",
+   "radius_km": 500,
+   "ramp_h": 1.0,
+   "strain_start_h": 8.0,
+   "failure": {
+    "station": "victoria",
+    "comps": [
+     9,
+     24
+    ],
+    "mode": "bypass",
+    "t_fail_h": 11.0,
+    "delay_h": 3.0,
+    "acute_class": false
+   },
+   "scenario_id": "S05"
+  },
+  {
+   "kind": "strain",
+   "radius_km": 575,
+   "ramp_h": 2.0,
+   "strain_start_h": 9.0,
+   "failure": null,
+   "scenario_id": "S06"
+  },
+  {
+   "kind": "strain",
+   "radius_km": 500,
+   "ramp_h": 0.5,
+   "strain_start_h": 6.5,
+   "failure": {
+    "station": "houston_c20",
+    "comps": [
+     20
+    ],
+    "mode": "isolate",
+    "t_fail_h": 9.5,
+    "delay_h": 3.0,
+    "acute_class": true
+   },
+   "scenario_id": "S07"
+  },
+  {
+   "kind": "strain",
+   "radius_km": 650,
+   "ramp_h": 1.0,
+   "strain_start_h": 6.5,
+   "failure": {
+    "station": "victoria",
+    "comps": [
+     9,
+     24
+    ],
+    "mode": "isolate",
+    "t_fail_h": 12.5,
+    "delay_h": 6.0,
+    "acute_class": false
+   },
+   "scenario_id": "S08"
+  },
+  {
+   "kind": "strain",
+   "radius_km": 500,
+   "ramp_h": 0.25,
+   "strain_start_h": 7.0,
+   "failure": null,
+   "scenario_id": "S09"
+  },
+  {
+   "kind": "strain",
+   "radius_km": 675,
+   "ramp_h": 6.0,
+   "strain_start_h": 8.0,
+   "failure": null,
+   "scenario_id": "S10"
+  },
+  {
+   "kind": "strain",
+   "radius_km": 675,
+   "ramp_h": 6.0,
+   "strain_start_h": 8.0,
+   "failure": {
+    "station": "station_c1",
+    "comps": [
+     1
+    ],
+    "mode": "isolate",
+    "t_fail_h": 9.0,
+    "delay_h": 1.0,
+    "acute_class": false
+   },
+   "scenario_id": "S11"
+  },
+  {
+   "kind": "strain",
+   "radius_km": 700,
+   "ramp_h": 1.0,
+   "strain_start_h": 8.0,
+   "failure": null,
+   "scenario_id": "S12"
+  },
+  {
+   "kind": "strain",
+   "radius_km": 500,
+   "ramp_h": 0.25,
+   "strain_start_h": 8.5,
+   "failure": {
+    "station": "station_c21",
+    "comps": [
+     21
+    ],
+    "mode": "isolate",
+    "t_fail_h": 11.5,
+    "delay_h": 3.0,
+    "acute_class": false
+   },
+   "scenario_id": "S13"
+  },
+  {
+   "kind": "strain",
+   "radius_km": 500,
+   "ramp_h": 2.0,
+   "strain_start_h": 7.5,
+   "failure": {
+    "station": "station_c1",
+    "comps": [
+     1
+    ],
+    "mode": "isolate",
+    "t_fail_h": 10.5,
+    "delay_h": 3.0,
+    "acute_class": false
+   },
+   "scenario_id": "S14"
+  },
+  {
+   "kind": "strain",
+   "radius_km": 650,
+   "ramp_h": 0.25,
+   "strain_start_h": 6.5,
+   "failure": {
+    "station": "victoria",
+    "comps": [
+     9,
+     24
+    ],
+    "mode": "bypass",
+    "t_fail_h": 7.0,
+    "delay_h": 0.5,
+    "acute_class": false
+   },
+   "scenario_id": "S15"
+  },
+  {
+   "kind": "strain",
+   "radius_km": 575,
+   "ramp_h": 1.0,
+   "strain_start_h": 9.0,
+   "failure": null,
+   "scenario_id": "S16"
+  },
+  {
+   "kind": "control",
+   "scenario_id": "S17"
+  },
+  {
+   "kind": "control",
+   "scenario_id": "S18"
+  },
+  {
+   "kind": "control",
+   "scenario_id": "S19"
+  },
+  {
+   "kind": "control",
+   "scenario_id": "S20"
+  }
+ ],
+ "inputs": [
+  {
+   "scenario_id": "S19",
+   "noise_seed": 2107033902,
+   "code": "3YPK7K"
+  },
+  {
+   "scenario_id": "S09",
+   "noise_seed": 2107169153,
+   "code": "PMWYGE"
+  },
+  {
+   "scenario_id": "S20",
+   "noise_seed": 551434037,
+   "code": "6RW3JZ"
+  },
+  {
+   "scenario_id": "S12",
+   "noise_seed": 1087822449,
+   "code": "WF2JD4"
+  },
+  {
+   "scenario_id": "S01",
+   "noise_seed": 852349119,
+   "code": "JEKTW7"
+  },
+  {
+   "scenario_id": "S14",
+   "noise_seed": 178336419,
+   "code": "BRD7JS"
+  },
+  {
+   "scenario_id": "S09",
+   "noise_seed": 292386400,
+   "code": "7PHMQX"
+  },
+  {
+   "scenario_id": "S03",
+   "noise_seed": 1733419980,
+   "code": "XJARFP"
+  },
+  {
+   "scenario_id": "S15",
+   "noise_seed": 2086038207,
+   "code": "W937NU"
+  },
+  {
+   "scenario_id": "S05",
+   "noise_seed": 777188063,
+   "code": "PS2M4Y"
+  },
+  {
+   "scenario_id": "S20",
+   "noise_seed": 140385023,
+   "code": "8FHY62"
+  },
+  {
+   "scenario_id": "S05",
+   "noise_seed": 2080468841,
+   "code": "Y5U4A4"
+  },
+  {
+   "scenario_id": "S15",
+   "noise_seed": 1006099710,
+   "code": "ZCFK82"
+  },
+  {
+   "scenario_id": "S20",
+   "noise_seed": 206318766,
+   "code": "9KVMG7"
+  },
+  {
+   "scenario_id": "S19",
+   "noise_seed": 1447682224,
+   "code": "8PEWFR"
+  },
+  {
+   "scenario_id": "S04",
+   "noise_seed": 906336379,
+   "code": "VXXVEN"
+  },
+  {
+   "scenario_id": "S04",
+   "noise_seed": 1397182142,
+   "code": "URSXAR"
+  },
+  {
+   "scenario_id": "S03",
+   "noise_seed": 1115416369,
+   "code": "WDU4W5"
+  },
+  {
+   "scenario_id": "S08",
+   "noise_seed": 797438369,
+   "code": "THCUGP"
+  },
+  {
+   "scenario_id": "S04",
+   "noise_seed": 1822453020,
+   "code": "CHM9BQ"
+  },
+  {
+   "scenario_id": "S15",
+   "noise_seed": 472211997,
+   "code": "8BF223"
+  },
+  {
+   "scenario_id": "S20",
+   "noise_seed": 573380874,
+   "code": "864DZD"
+  },
+  {
+   "scenario_id": "S01",
+   "noise_seed": 1822589553,
+   "code": "YRYX3C"
+  },
+  {
+   "scenario_id": "S06",
+   "noise_seed": 2021318112,
+   "code": "RE3YR8"
+  },
+  {
+   "scenario_id": "S05",
+   "noise_seed": 108607732,
+   "code": "2XMXYA"
+  },
+  {
+   "scenario_id": "S19",
+   "noise_seed": 1592716896,
+   "code": "HBCVJP"
+  },
+  {
+   "scenario_id": "S13",
+   "noise_seed": 1633728707,
+   "code": "EJ2XP8"
+  },
+  {
+   "scenario_id": "S08",
+   "noise_seed": 955632039,
+   "code": "MGU36J"
+  },
+  {
+   "scenario_id": "S16",
+   "noise_seed": 1443805692,
+   "code": "VMCVA3"
+  },
+  {
+   "scenario_id": "S06",
+   "noise_seed": 614731583,
+   "code": "5GHFRJ"
+  },
+  {
+   "scenario_id": "S18",
+   "noise_seed": 1104108710,
+   "code": "7AEKQD"
+  },
+  {
+   "scenario_id": "S13",
+   "noise_seed": 33142557,
+   "code": "XCBRQ9"
+  },
+  {
+   "scenario_id": "S15",
+   "noise_seed": 81339889,
+   "code": "53XWZC"
+  },
+  {
+   "scenario_id": "S13",
+   "noise_seed": 423381568,
+   "code": "GXE7CS"
+  },
+  {
+   "scenario_id": "S10",
+   "noise_seed": 29086167,
+   "code": "ETFQ6B"
+  },
+  {
+   "scenario_id": "S20",
+   "noise_seed": 1379919475,
+   "code": "9MUDR2"
+  },
+  {
+   "scenario_id": "S11",
+   "noise_seed": 554312738,
+   "code": "GD5NPD"
+  },
+  {
+   "scenario_id": "S14",
+   "noise_seed": 1078029996,
+   "code": "AWU2NN"
+  },
+  {
+   "scenario_id": "S05",
+   "noise_seed": 926779519,
+   "code": "N8ADKB"
+  },
+  {
+   "scenario_id": "S07",
+   "noise_seed": 1821694279,
+   "code": "7NFEBR"
+  },
+  {
+   "scenario_id": "S15",
+   "noise_seed": 238083389,
+   "code": "AS3AGT"
+  },
+  {
+   "scenario_id": "S02",
+   "noise_seed": 1784608919,
+   "code": "2ARE5Z"
+  },
+  {
+   "scenario_id": "S06",
+   "noise_seed": 580474058,
+   "code": "GDY7HC"
+  },
+  {
+   "scenario_id": "S04",
+   "noise_seed": 1539920057,
+   "code": "G6Y4U3"
+  },
+  {
+   "scenario_id": "S01",
+   "noise_seed": 1558367950,
+   "code": "VYABNS"
+  },
+  {
+   "scenario_id": "S09",
+   "noise_seed": 117873746,
+   "code": "ZCX3U9"
+  },
+  {
+   "scenario_id": "S12",
+   "noise_seed": 150649727,
+   "code": "KSBW9B"
+  },
+  {
+   "scenario_id": "S12",
+   "noise_seed": 650434419,
+   "code": "DC3KDH"
+  },
+  {
+   "scenario_id": "S08",
+   "noise_seed": 1969817240,
+   "code": "4CWENU"
+  },
+  {
+   "scenario_id": "S04",
+   "noise_seed": 1407031827,
+   "code": "86EJS2"
+  },
+  {
+   "scenario_id": "S07",
+   "noise_seed": 2022617019,
+   "code": "859RMW"
+  },
+  {
+   "scenario_id": "S06",
+   "noise_seed": 1696794861,
+   "code": "P7Q64D"
+  },
+  {
+   "scenario_id": "S11",
+   "noise_seed": 1627103405,
+   "code": "BWY8WR"
+  },
+  {
+   "scenario_id": "S10",
+   "noise_seed": 506456934,
+   "code": "6HXN6U"
+  },
+  {
+   "scenario_id": "S18",
+   "noise_seed": 2030460122,
+   "code": "9KZKWU"
+  },
+  {
+   "scenario_id": "S03",
+   "noise_seed": 174262540,
+   "code": "86DDPY"
+  },
+  {
+   "scenario_id": "S16",
+   "noise_seed": 2041390077,
+   "code": "UDZTTY"
+  },
+  {
+   "scenario_id": "S04",
+   "noise_seed": 539565067,
+   "code": "TJ9B69"
+  },
+  {
+   "scenario_id": "S05",
+   "noise_seed": 213511916,
+   "code": "8R33V2"
+  },
+  {
+   "scenario_id": "S13",
+   "noise_seed": 1930556891,
+   "code": "5RW5G9"
+  },
+  {
+   "scenario_id": "S15",
+   "noise_seed": 338592276,
+   "code": "KJMW2W"
+  },
+  {
+   "scenario_id": "S07",
+   "noise_seed": 534378337,
+   "code": "NVZABR"
+  },
+  {
+   "scenario_id": "S18",
+   "noise_seed": 1106334327,
+   "code": "8HE54H"
+  },
+  {
+   "scenario_id": "S08",
+   "noise_seed": 861225062,
+   "code": "MP992D"
+  },
+  {
+   "scenario_id": "S17",
+   "noise_seed": 2033942328,
+   "code": "N3SHMN"
+  },
+  {
+   "scenario_id": "S09",
+   "noise_seed": 1771813941,
+   "code": "XT3Q92"
+  },
+  {
+   "scenario_id": "S02",
+   "noise_seed": 1921704711,
+   "code": "ZY5NWX"
+  },
+  {
+   "scenario_id": "S11",
+   "noise_seed": 701288223,
+   "code": "7MQHR8"
+  },
+  {
+   "scenario_id": "S12",
+   "noise_seed": 599444015,
+   "code": "SMQUSN"
+  },
+  {
+   "scenario_id": "S04",
+   "noise_seed": 1458355388,
+   "code": "BST38C"
+  },
+  {
+   "scenario_id": "S20",
+   "noise_seed": 802427633,
+   "code": "DQZXYN"
+  },
+  {
+   "scenario_id": "S05",
+   "noise_seed": 217752407,
+   "code": "W4KH27"
+  },
+  {
+   "scenario_id": "S06",
+   "noise_seed": 1031969788,
+   "code": "MXYNPG"
+  },
+  {
+   "scenario_id": "S07",
+   "noise_seed": 2047739594,
+   "code": "AAF7XJ"
+  },
+  {
+   "scenario_id": "S07",
+   "noise_seed": 1281938895,
+   "code": "ZNW5KG"
+  },
+  {
+   "scenario_id": "S11",
+   "noise_seed": 504158596,
+   "code": "N8ANMY"
+  },
+  {
+   "scenario_id": "S04",
+   "noise_seed": 1569033787,
+   "code": "NZYDYH"
+  },
+  {
+   "scenario_id": "S04",
+   "noise_seed": 172775585,
+   "code": "7WSXWV"
+  },
+  {
+   "scenario_id": "S02",
+   "noise_seed": 850950622,
+   "code": "EZA7JU"
+  },
+  {
+   "scenario_id": "S18",
+   "noise_seed": 233690751,
+   "code": "V4TYCV"
+  },
+  {
+   "scenario_id": "S07",
+   "noise_seed": 168511559,
+   "code": "J9SBS4"
+  },
+  {
+   "scenario_id": "S18",
+   "noise_seed": 847450637,
+   "code": "AKXHHV"
+  },
+  {
+   "scenario_id": "S07",
+   "noise_seed": 568493839,
+   "code": "ADHMVY"
+  },
+  {
+   "scenario_id": "S16",
+   "noise_seed": 1760312331,
+   "code": "CTTE7Y"
+  },
+  {
+   "scenario_id": "S13",
+   "noise_seed": 1292653522,
+   "code": "HNS9T7"
+  },
+  {
+   "scenario_id": "S19",
+   "noise_seed": 2047235059,
+   "code": "T54RUZ"
+  },
+  {
+   "scenario_id": "S19",
+   "noise_seed": 1874715803,
+   "code": "K576AF"
+  },
+  {
+   "scenario_id": "S13",
+   "noise_seed": 1495269631,
+   "code": "WNJ2TU"
+  },
+  {
+   "scenario_id": "S14",
+   "noise_seed": 263679057,
+   "code": "R73PPA"
+  },
+  {
+   "scenario_id": "S19",
+   "noise_seed": 1894814859,
+   "code": "KE98AS"
+  },
+  {
+   "scenario_id": "S12",
+   "noise_seed": 529788402,
+   "code": "E6BEQS"
+  },
+  {
+   "scenario_id": "S16",
+   "noise_seed": 1357444287,
+   "code": "UJYG89"
+  },
+  {
+   "scenario_id": "S08",
+   "noise_seed": 1835557174,
+   "code": "GTHXQE"
+  },
+  {
+   "scenario_id": "S15",
+   "noise_seed": 2087866592,
+   "code": "S3264A"
+  },
+  {
+   "scenario_id": "S12",
+   "noise_seed": 1207595750,
+   "code": "WN29TW"
+  },
+  {
+   "scenario_id": "S02",
+   "noise_seed": 942830404,
+   "code": "F94A5U"
+  },
+  {
+   "scenario_id": "S17",
+   "noise_seed": 1130943923,
+   "code": "USDP67"
+  },
+  {
+   "scenario_id": "S01",
+   "noise_seed": 1339590056,
+   "code": "X2AM66"
+  },
+  {
+   "scenario_id": "S01",
+   "noise_seed": 1499478918,
+   "code": "XV4NW2"
+  },
+  {
+   "scenario_id": "S13",
+   "noise_seed": 798129392,
+   "code": "HU4RVC"
+  },
+  {
+   "scenario_id": "S09",
+   "noise_seed": 805280510,
+   "code": "F6KZ6K"
+  },
+  {
+   "scenario_id": "S12",
+   "noise_seed": 1819631097,
+   "code": "6DCQM2"
+  },
+  {
+   "scenario_id": "S19",
+   "noise_seed": 1888883655,
+   "code": "ABTZ6M"
+  },
+  {
+   "scenario_id": "S18",
+   "noise_seed": 320530114,
+   "code": "AZ5EJD"
+  },
+  {
+   "scenario_id": "S18",
+   "noise_seed": 1174732537,
+   "code": "FH7PFH"
+  },
+  {
+   "scenario_id": "S20",
+   "noise_seed": 614411843,
+   "code": "Y5HF33"
+  },
+  {
+   "scenario_id": "S01",
+   "noise_seed": 919312995,
+   "code": "ZTBB5Q"
+  },
+  {
+   "scenario_id": "S10",
+   "noise_seed": 344251989,
+   "code": "VKV658"
+  },
+  {
+   "scenario_id": "S12",
+   "noise_seed": 1846929863,
+   "code": "NGG8Q5"
+  },
+  {
+   "scenario_id": "S14",
+   "noise_seed": 1594722817,
+   "code": "7XVJ7U"
+  },
+  {
+   "scenario_id": "S13",
+   "noise_seed": 390616477,
+   "code": "RWVDKD"
+  },
+  {
+   "scenario_id": "S01",
+   "noise_seed": 1313886858,
+   "code": "E6VZ79"
+  },
+  {
+   "scenario_id": "S16",
+   "noise_seed": 1982272303,
+   "code": "EHH99H"
+  },
+  {
+   "scenario_id": "S17",
+   "noise_seed": 1789312248,
+   "code": "R3PX67"
+  },
+  {
+   "scenario_id": "S17",
+   "noise_seed": 786495729,
+   "code": "FAA7KZ"
+  },
+  {
+   "scenario_id": "S17",
+   "noise_seed": 555189143,
+   "code": "EMV5P3"
+  },
+  {
+   "scenario_id": "S17",
+   "noise_seed": 514874740,
+   "code": "8W29DG"
+  },
+  {
+   "scenario_id": "S12",
+   "noise_seed": 50486299,
+   "code": "4JXJXQ"
+  },
+  {
+   "scenario_id": "S15",
+   "noise_seed": 2123588251,
+   "code": "7XVV6F"
+  },
+  {
+   "scenario_id": "S13",
+   "noise_seed": 14247351,
+   "code": "3FJRV8"
+  },
+  {
+   "scenario_id": "S18",
+   "noise_seed": 187605397,
+   "code": "RUWBQ6"
+  },
+  {
+   "scenario_id": "S07",
+   "noise_seed": 1807255243,
+   "code": "VHXWJF"
+  },
+  {
+   "scenario_id": "S09",
+   "noise_seed": 2021228306,
+   "code": "3E6NUA"
+  },
+  {
+   "scenario_id": "S06",
+   "noise_seed": 348966767,
+   "code": "RQ79ZT"
+  },
+  {
+   "scenario_id": "S16",
+   "noise_seed": 1401342097,
+   "code": "Z6AU9X"
+  },
+  {
+   "scenario_id": "S10",
+   "noise_seed": 2043142607,
+   "code": "CE4UQ9"
+  },
+  {
+   "scenario_id": "S11",
+   "noise_seed": 722024572,
+   "code": "TDWABC"
+  },
+  {
+   "scenario_id": "S02",
+   "noise_seed": 417939077,
+   "code": "EJ2KB3"
+  },
+  {
+   "scenario_id": "S16",
+   "noise_seed": 1715466404,
+   "code": "2H3PVJ"
+  },
+  {
+   "scenario_id": "S03",
+   "noise_seed": 869131188,
+   "code": "V56V7M"
+  },
+  {
+   "scenario_id": "S16",
+   "noise_seed": 1918511872,
+   "code": "CDDEFD"
+  },
+  {
+   "scenario_id": "S17",
+   "noise_seed": 577006219,
+   "code": "G8GK6M"
+  },
+  {
+   "scenario_id": "S07",
+   "noise_seed": 27130468,
+   "code": "CSF45X"
+  },
+  {
+   "scenario_id": "S14",
+   "noise_seed": 377873028,
+   "code": "GYVXVW"
+  },
+  {
+   "scenario_id": "S07",
+   "noise_seed": 326368499,
+   "code": "9R9ND5"
+  },
+  {
+   "scenario_id": "S10",
+   "noise_seed": 729513691,
+   "code": "ZVMX28"
+  },
+  {
+   "scenario_id": "S02",
+   "noise_seed": 2108109004,
+   "code": "BBKZTH"
+  },
+  {
+   "scenario_id": "S19",
+   "noise_seed": 716935713,
+   "code": "FZGAZC"
+  },
+  {
+   "scenario_id": "S03",
+   "noise_seed": 833669841,
+   "code": "ZNCT3X"
+  },
+  {
+   "scenario_id": "S16",
+   "noise_seed": 1456429151,
+   "code": "KR3AA2"
+  },
+  {
+   "scenario_id": "S14",
+   "noise_seed": 499131360,
+   "code": "QM4SJF"
+  },
+  {
+   "scenario_id": "S15",
+   "noise_seed": 781292250,
+   "code": "ZQKMMF"
+  },
+  {
+   "scenario_id": "S10",
+   "noise_seed": 407959707,
+   "code": "CQJA54"
+  },
+  {
+   "scenario_id": "S05",
+   "noise_seed": 1717971393,
+   "code": "Q6QJCX"
+  },
+  {
+   "scenario_id": "S12",
+   "noise_seed": 1825291601,
+   "code": "7QRMDB"
+  },
+  {
+   "scenario_id": "S03",
+   "noise_seed": 166814143,
+   "code": "C64Y39"
+  },
+  {
+   "scenario_id": "S16",
+   "noise_seed": 1463607374,
+   "code": "BG6XQW"
+  },
+  {
+   "scenario_id": "S11",
+   "noise_seed": 1974452697,
+   "code": "6Q6M53"
+  },
+  {
+   "scenario_id": "S05",
+   "noise_seed": 1059790349,
+   "code": "E5G6S4"
+  },
+  {
+   "scenario_id": "S11",
+   "noise_seed": 376880900,
+   "code": "CSESS3"
+  },
+  {
+   "scenario_id": "S03",
+   "noise_seed": 1097613232,
+   "code": "6YBAZ6"
+  },
+  {
+   "scenario_id": "S06",
+   "noise_seed": 190833288,
+   "code": "8UQZRN"
+  },
+  {
+   "scenario_id": "S10",
+   "noise_seed": 1442557847,
+   "code": "ASGEM9"
+  },
+  {
+   "scenario_id": "S11",
+   "noise_seed": 1723071497,
+   "code": "5BD3BR"
+  },
+  {
+   "scenario_id": "S02",
+   "noise_seed": 1681811745,
+   "code": "2R3MRK"
+  },
+  {
+   "scenario_id": "S10",
+   "noise_seed": 1075856993,
+   "code": "76S7EY"
+  },
+  {
+   "scenario_id": "S08",
+   "noise_seed": 976938882,
+   "code": "HRAD2H"
+  },
+  {
+   "scenario_id": "S08",
+   "noise_seed": 1201197675,
+   "code": "YSX5GN"
+  },
+  {
+   "scenario_id": "S05",
+   "noise_seed": 752291474,
+   "code": "JM8YS2"
+  },
+  {
+   "scenario_id": "S11",
+   "noise_seed": 1549381676,
+   "code": "JYPDEJ"
+  },
+  {
+   "scenario_id": "S02",
+   "noise_seed": 1964221416,
+   "code": "CN4CJ9"
+  },
+  {
+   "scenario_id": "S06",
+   "noise_seed": 39225906,
+   "code": "5ZEKSV"
+  },
+  {
+   "scenario_id": "S03",
+   "noise_seed": 1763946497,
+   "code": "R5J3G6"
+  },
+  {
+   "scenario_id": "S19",
+   "noise_seed": 1803449548,
+   "code": "V9DQUU"
+  },
+  {
+   "scenario_id": "S01",
+   "noise_seed": 1442576409,
+   "code": "UNKM3R"
+  },
+  {
+   "scenario_id": "S08",
+   "noise_seed": 2139019111,
+   "code": "V2S28F"
+  },
+  {
+   "scenario_id": "S03",
+   "noise_seed": 259803289,
+   "code": "Y97GM7"
+  },
+  {
+   "scenario_id": "S02",
+   "noise_seed": 1137799270,
+   "code": "AF6H43"
+  },
+  {
+   "scenario_id": "S06",
+   "noise_seed": 1985510329,
+   "code": "N8QTU7"
+  },
+  {
+   "scenario_id": "S06",
+   "noise_seed": 737478014,
+   "code": "QER8M8"
+  },
+  {
+   "scenario_id": "S01",
+   "noise_seed": 1459570416,
+   "code": "R84E34"
+  },
+  {
+   "scenario_id": "S13",
+   "noise_seed": 560539461,
+   "code": "2MPYMA"
+  },
+  {
+   "scenario_id": "S19",
+   "noise_seed": 344247004,
+   "code": "NMUYWG"
+  },
+  {
+   "scenario_id": "S02",
+   "noise_seed": 858793165,
+   "code": "U6W2Y5"
+  },
+  {
+   "scenario_id": "S08",
+   "noise_seed": 1428970165,
+   "code": "GD7GMP"
+  },
+  {
+   "scenario_id": "S09",
+   "noise_seed": 1482276479,
+   "code": "EKCFNV"
+  },
+  {
+   "scenario_id": "S18",
+   "noise_seed": 2049969832,
+   "code": "SCPQWC"
+  },
+  {
+   "scenario_id": "S14",
+   "noise_seed": 1924050360,
+   "code": "CXPFP7"
+  },
+  {
+   "scenario_id": "S17",
+   "noise_seed": 1353319053,
+   "code": "WBPC5E"
+  },
+  {
+   "scenario_id": "S03",
+   "noise_seed": 1542501069,
+   "code": "NU4PN6"
+  },
+  {
+   "scenario_id": "S14",
+   "noise_seed": 1185168945,
+   "code": "MF2BDQ"
+  },
+  {
+   "scenario_id": "S15",
+   "noise_seed": 1281600942,
+   "code": "PDXPXK"
+  },
+  {
+   "scenario_id": "S14",
+   "noise_seed": 560365785,
+   "code": "U33GZV"
+  },
+  {
+   "scenario_id": "S20",
+   "noise_seed": 551424914,
+   "code": "E3ZKRT"
+  },
+  {
+   "scenario_id": "S17",
+   "noise_seed": 658227239,
+   "code": "3WF9U5"
+  },
+  {
+   "scenario_id": "S01",
+   "noise_seed": 1378408067,
+   "code": "7GAP3J"
+  },
+  {
+   "scenario_id": "S09",
+   "noise_seed": 1458713005,
+   "code": "K8ENSY"
+  },
+  {
+   "scenario_id": "S17",
+   "noise_seed": 1433715172,
+   "code": "JYKWDF"
+  },
+  {
+   "scenario_id": "S10",
+   "noise_seed": 153628880,
+   "code": "V55RGZ"
+  },
+  {
+   "scenario_id": "S08",
+   "noise_seed": 303629488,
+   "code": "FHJFV6"
+  },
+  {
+   "scenario_id": "S04",
+   "noise_seed": 1818348717,
+   "code": "JMDAZH"
+  },
+  {
+   "scenario_id": "S14",
+   "noise_seed": 121695152,
+   "code": "ACTHMP"
+  },
+  {
+   "scenario_id": "S11",
+   "noise_seed": 1455451002,
+   "code": "TZG9KP"
+  },
+  {
+   "scenario_id": "S05",
+   "noise_seed": 176173194,
+   "code": "5V72YE"
+  },
+  {
+   "scenario_id": "S20",
+   "noise_seed": 173449216,
+   "code": "F3PMQB"
+  },
+  {
+   "scenario_id": "S09",
+   "noise_seed": 1568454797,
+   "code": "PA9QUC"
+  },
+  {
+   "scenario_id": "S09",
+   "noise_seed": 205260673,
+   "code": "N7J5G5"
+  },
+  {
+   "scenario_id": "S10",
+   "noise_seed": 1497101454,
+   "code": "R8Z3UK"
+  },
+  {
+   "scenario_id": "S20",
+   "noise_seed": 756036851,
+   "code": "T2RDKR"
+  },
+  {
+   "scenario_id": "S18",
+   "noise_seed": 1901506118,
+   "code": "M8KNNV"
+  }
+ ]
+}

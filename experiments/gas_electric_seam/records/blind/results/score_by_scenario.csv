@@ -1,0 +1,21 @@
+scenario,kind,run,failure,n,gated,gate_h_med,runback_h,B0_h_med,strain_start_h,ramp_h,radius_km
+S01,strain,R01,station_c23 isolate,10,10,14.58,,31.83,9.0,4.0,500.0
+S02,strain,R02,permian isolate,10,10,9.62,28.68,20.75,7.5,2.0,575.0
+S03,strain,R03,,10,10,10.88,,31.0,6.5,2.0,475.0
+S04,strain,R04,station_c21 isolate,10,10,9.83,27.42,20.25,8.0,4.0,600.0
+S05,strain,R05,victoria bypass,10,10,11.25,,27.5,8.0,1.0,500.0
+S06,strain,R06,,10,10,11.21,30.32,22.25,9.0,2.0,575.0
+S07,strain,R07,houston_c20 isolate,10,10,9.58,34.93,21.58,6.5,0.5,500.0
+S08,strain,R08,victoria isolate,10,10,7.33,22.1,16.42,6.5,1.0,650.0
+S09,strain,R09,,10,10,9.92,,27.75,7.0,0.25,500.0
+S10,strain,R10,,10,10,10.12,26.73,20.5,8.0,6.0,675.0
+S11,strain,R11,station_c1 isolate,10,10,10.17,27.18,20.92,8.0,6.0,675.0
+S12,strain,R12,,10,10,8.92,23.75,17.75,8.0,1.0,700.0
+S13,strain,R13,station_c21 isolate,10,10,11.46,,28.42,8.5,0.25,500.0
+S14,strain,R14,station_c1 isolate,10,10,11.21,,30.62,7.5,2.0,500.0
+S15,strain,R15,victoria bypass,10,10,7.0,22.85,16.0,6.5,0.25,650.0
+S16,strain,R16,,10,10,10.79,29.82,21.75,9.0,1.0,575.0
+S17,control,R17,,10,0,,,,,,
+S18,control,R17,,10,0,,,,,,
+S19,control,R17,,10,0,,,,,,
+S20,control,R17,,10,0,,,,,,
