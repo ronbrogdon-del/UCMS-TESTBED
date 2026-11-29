@@ -1,15 +1,19 @@
+"""Score the blind test (protocol Section 2C). Run from experiments/gas_electric_seam: python3 -I src/score_blind.py
+Reads records/blind/results/{SEALED_answer_key.json,TRUTH_INDEX.json,sim_records/,baseline_alarms.csv} and records/blind/blind1_gate_times.csv."""
+import os
+RES = "records/blind/results"
 import json, pandas as pd, numpy as np
-key = json.load(open("sealed/SEALED_answer_key.json")); idx = json.load(open("sealed/TRUTH_INDEX.json"))
+key = json.load(open(f"{RES}/SEALED_answer_key.json")); idx = json.load(open(f"{RES}/TRUTH_INDEX.json"))
 T0 = pd.Timestamp("2030-01-01 00:00")
 scen = {s["scenario_id"]: s for s in key["scenarios"]}
 sid2run = {sid: rid for rid, v in idx["runs"].items() for sid in v["scenarios"]}
 runback = {}; trip = {}
 for rid in idx["runs"]:
-    r = pd.read_csv(f"sealed/{rid}_record_by_minute.csv")
+    r = pd.read_csv(f"{RES}/sim_records/{rid}_record_by_minute.csv")
     rb = r[r.plants_runback > 0]; runback[rid] = None if rb.empty else T0 + pd.Timedelta(seconds=float(rb.t_s.iloc[0]))
     tp = r[r.plants_trip > 0]; trip[rid] = None if tp.empty else T0 + pd.Timedelta(seconds=float(tp.t_s.iloc[0]))
-g = pd.read_csv("blind1_gate_times.csv").set_index("code")
-a = pd.read_csv("baseline_alarms.csv"); a["code"] = a.input.str[6:]; a = a.set_index("code")
+g = pd.read_csv("records/blind/blind1_gate_times.csv").set_index("code")
+a = pd.read_csv(f"{RES}/baseline_alarms.csv"); a["code"] = a.input.str[6:]; a = a.set_index("code")
 rows = []
 for x in key["inputs"]:
     s = scen[x["scenario_id"]]; rid = sid2run[x["scenario_id"]]; c = x["code"]
@@ -43,12 +47,12 @@ for m in ("B1", "B2", "B3"):
                           ties=int((both & (S.gate == S[m])).sum()), median_diff_min=float(diff.median()),
                           method_fired_strain=int(S[m].notna().sum()), false_alarms_method=fm, false_gates_gate=gate_false,
                           adds_value=bool(earlier.mean() > 0.5 and gate_false <= fm))
-json.dump(out, open("score_summary.json", "w"), indent=1, default=str); print(json.dumps(out, indent=1, default=str))
+json.dump(out, open(f"{RES}/score_summary.json", "w"), indent=1, default=str); print(json.dumps(out, indent=1, default=str))
 # per-scenario table
 per = df.groupby("scenario").agg(kind=("kind", "first"), run=("run", "first"), failure=("failure", "first"), n=("code", "size"),
       gated=("gate", lambda v: int(v.notna().sum())), gate_h_med=("gate", lambda v: None if v.isna().all() else round(float(((v.dropna() - T0).dt.total_seconds() / 3600).median()), 2)),
       runback_h=("runback", lambda v: None if v.isna().all() else round((v.iloc[0] - T0).total_seconds() / 3600, 2)),
       B0_h_med=("B0", lambda v: None if v.isna().all() else round(float(((v.dropna() - T0).dt.total_seconds() / 3600).median()), 2)))
 sc = pd.DataFrame([dict(scenario=k, strain_start_h=v.get("strain_start_h"), ramp_h=v.get("ramp_h"), radius_km=v.get("radius_km")) for k, v in scen.items()]).set_index("scenario")
-per = per.join(sc); per.to_csv("score_by_scenario.csv"); print(per.to_string())
-df.to_csv("score_by_input.csv", index=False)
+per = per.join(sc); per.to_csv(f"{RES}/score_by_scenario.csv"); print(per.to_string())
+df.to_csv(f"{RES}/score_by_input.csv", index=False)
